@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Do Bairro — cafés, doces e salgados em um ambiente acolhedor. Veja cardápio, horários e contato.">
+  <meta name="theme-color" content="#6b3f23">
+  <title>Café Do Bairro — O melhor do bairro</title>
+<meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Café Do Bairro — O melhor do bairro">
+  <meta property="og:description" content="Cafés, doces e salgados feitos com carinho. Venha nos visitar.">
+  <meta property="og:image" content="./assets/hero-800.jpg">
+  <meta property="og:url" content="https://www.cafedobairro.com.br">
+
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cookie&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Café Do Bairro",
+    "description": "Cafeteria com cafés, doces e salgados feitos com carinho."
+    "url": "https://www.cafedobairro.com.br",
+    "telephone": "+55-00-99999-0000",
+    "email": "contato@cafedobairro.com.br",
+    "image": "https://www.cafedobairro.com.br/assets/hero-800.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua das Flores, 123",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "postalCode": "01000-000",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"18:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"14:00"}
+    ],
+    "servesCuisine": "Café, doces e salgados",
+    "priceRange": "$$",
+    "sameAs": [
+      "https://www.instagram.com/cafedobairro.sp",
+      "https://www.facebook.com/cafedobairro.sp"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="brand">
+      <a class="brand-link" href="#inicio" aria-label="Ir para o início">
+        <img class="brand-logo" src="./assets/logo.svg" alt="Logo do Café Do Bairro" width="96" height="96">
+        <div class="brand-text">
+          <p class="brand-kicker">Desde 2025</p>
+          <p class="brand-name">Café Do Bairro</p>
+          <p class="brand-tagline">O melhor do melhor, pertinho de você.</p>
+        </div>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menu">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
+      <a class="nav-link" href="#sobre">Sobre</a>
+      <a class="nav-link" href="#diferenciais">Diferenciais</a>
+      <a class="nav-link" href="#cardapio">Cardápio</a>
+      <a class="nav-link" href="#depoimentos">Depoimentos</a>
+      <a class="nav-link" href="#horario">Horário</a>
+      <a class="nav-link" href="#onde-estamos">Onde estamos</a>
+      <a class="nav-link nav-cta" href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source type="image/webp" srcset="./assets/hero-800.webp 800w, ./assets/hero-1600.webp 1600w" sizes="100vw">
+          <img src="./assets/hero-1600.jpg" srcset="./assets/hero-800.jpg 800w, ./assets/hero-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow eyebrow-light">Bem-vindo ao seu cantinho</p>
+        <h1 id="titulo-hero">O café que abraça <span class="hero-highlight">o seu dia.</span></h1>
+        <p class="lead lead-light">
+          No <strong>Café Do Bairro</strong>, cada xícara é preparada com carinho, com grãos selecionados
+          e aquele sabor que faz você se sentir em casa. Uma pausa gostosa, pertinho de você.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cardapio">Ver cardápio</a>
+          <a class="btn btn-outline" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20no%20Caf%C3%A9%20Do%20Bairro.%20%F0%9F%98%8A" target="_blank" rel="noopener noreferrer">
+            <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.15-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.62 0 12-5.38 12-12 0-3.2-1.25-6.21-3.5-8.52zM12.02 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.65.95.97-3.56-.24-.37a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.45-9.9 9.92-9.9 2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.9-9.98 9.9zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+            Pedir no WhatsApp
+          </a>
+        </div>
+        <ul class="hero-badges" aria-label="Destaques rápidos">
+          <li><span class="badge-icon" aria-hidden="true">☕</span> Grãos selecionados</li>
+          <li><span class="badge-icon" aria-hidden="true">🥐</span> Feito na hora</li>
+          <li><span class="badge-icon" aria-hidden="true">💛</span> Ambiente acolhedor</li>
+        </ul>
+      </div>
+      <a class="hero-scroll" href="#sobre" aria-label="Rolar para a seção Sobre">
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="section-inner about-layout">
+        <div class="about-text reveal">
+          <p class="eyebrow">Sobre nós</p>
+          <h2 id="titulo-sobre">Um cantinho feito para o seu dia</h2>
+          <p class="lead">
+            O <strong>Café Do Bairro</strong> nasceu da vontade de criar um lugar onde todo mundo se sente em casa.
+            Aqui, o café é coado com calma, os salgados saem quentinhos e os doces têm gosto de carinho.
+          </p>
+          <p class="about-body">
+            Seja para começar a manhã, fazer uma pausa no trabalho ou encontrar os amigos, nosso espaço foi
+            pensado para você desacelerar e aproveitar o momento.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Feito com carinho</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">6+</span>
+              <span class="stat-label">Delícias no cardápio</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">Todo dia</span>
+              <span class="stat-label">Um motivo para voltar</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-media reveal">
+          <picture>
+            <source type="image/webp" srcset="./assets/cafe-gourmet-480.webp 480w, ./assets/cafe-gourmet-800.webp 800w" sizes="(max-width: 900px) 100vw, 45vw">
+            <img src="./assets/cafe-gourmet-800.jpg" srcset="./assets/cafe-gourmet-480.jpg 480w, ./assets/cafe-gourmet-800.jpg 800w" sizes="(max-width: 900px) 100vw, 45vw" alt="Xícara de café gourmet com latte art, servida sobre a mesa" loading="lazy" width="800" height="622" class="about-photo">
+          </picture>
+          <div class="about-note">
+            <span class="about-note-icon" aria-hidden="true">☕</span>
+            <p><strong>Nosso café favorito?</strong> O próximo que vamos preparar para você.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="section section-alt" id="diferenciais" aria-labelledby="titulo-diferenciais">
+      <div class="section-inner">
+        <p class="eyebrow">Por que a gente</p>
+        <h2 id="titulo-diferenciais">Pequenos detalhes, grande diferença</h2>
+        <p class="section-desc">Tudo pensado para deixar a sua pausa mais gostosa.</p>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <h3>Grãos selecionados</h3>
+            <p>Cafés escolhidos com cuidado para um sabor marcante em toda xícara.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Feito na hora</h3>
+            <p>Salgados e doces preparados no dia, fresquinhos de verdade.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1-5h16l1 5"/><path d="M3 9a2 2 0 1 0 4 0 2 2 0 1 0 4 0 2 2 0 1 0 4 0 2 2 0 1 0 4 0"/><path d="M5 22V11.85"/><path d="M19 22V11.85"/><path d="M9 22v-6h6v6"/></svg>
+            </div>
+            <h3>Ambiente acolhedor</h3>
+            <p>Um cantinho tranquilo para trabalhar, conversar ou relaxar.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            </div>
+            <h3>Wi-Fi grátis</h3>
+            <p>Internet liberada para você estudar, trabalhar ou navegar à vontade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="section" id="cardapio" aria-labelledby="titulo-cardapio">
+      <div class="section-inner">
+        <p class="eyebrow">Nosso cardápio</p>
+        <h2 id="titulo-cardapio">Sabores que fazem você voltar</h2>
+        <p class="section-desc">Feitos na hora, com ingredientes frescos e muito sabor. Escolha seu favorito e peça pelo WhatsApp.</p>
+
+        <div class="menu-filters" role="group" aria-label="Filtrar cardápio">
+          <button class="filter-btn is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter-btn" type="button" data-filter="cafes" aria-pressed="false">Cafés</button>
+          <button class="filter-btn" type="button" data-filter="doces" aria-pressed="false">Doces</button>
+          <button class="filter-btn" type="button" data-filter="salgados" aria-pressed="false">Salgados</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Café Tradicional -->
+          <article class="menu-item reveal" data-category="cafes">
+            <div class="menu-media">
+              <button class="lightbox-trigger" type="button" data-full="./assets/cafe-tradicional-800.jpg" data-alt="Xícara de café tradicional" aria-label="Ampliar foto do Café Tradicional">
+                <picture>
+                  <source type="image/webp" srcset="./assets/cafe-tradicional-480.webp 480w, ./assets/cafe-tradicional-800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                  <img src="./assets/cafe-tradicional-800.jpg" srcset="./assets/cafe-tradicional-480.jpg 480w, ./assets/cafe-tradicional-800.jpg 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Xícara de café tradicional" loading="lazy" width="800" height="622">
+                </picture>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                </span>
+              </button>
+              <span class="menu-badge">Mais pedido</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-top">
+                <h3>Café Tradicional</h3>
+                <span class="price">R$ 8,00</span>
+              </div>
+              <p class="menu-desc">O clássico coado na hora, encorpado e aromático. Aquele sabor de casa.</p>
+              <div class="menu-meta">
+                <span class="tag">Quentinho</span>
+                <span class="tag">Clássico</span>
+              </div>
+              <a class="btn-order" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20*Caf%C3%A9%20Tradicional*%20(R%24%208%2C00)." target="_blank" rel="noopener noreferrer">
+                <span>Pedir este item</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Café Gourmet -->
+          <article class="menu-item reveal" data-category="cafes">
+            <div class="menu-media">
+              <button class="lightbox-trigger" type="button" data-full="./assets/cafe-gourmet-800.jpg" data-alt="Xícara de café gourmet com latte art" aria-label="Ampliar foto do Café Gourmet">
+                <picture>
+                  <source type="image/webp" srcset="./assets/cafe-gourmet-480.webp 480w, ./assets/cafe-gourmet-800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                  <img src="./assets/cafe-gourmet-800.jpg" srcset="./assets/cafe-gourmet-480.jpg 480w, ./assets/cafe-gourmet-800.jpg 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Xícara de café gourmet com latte art" loading="lazy" width="800" height="622">
+                </picture>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                </span>
+              </button>
+              <span class="menu-badge badge-special">Especial</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-top">
+                <h3>Café Gourmet</h3>
+                <span class="price">R$ 16,00</span>
+              </div>
+              <p class="menu-desc">Grãos selecionados, preparo especial e um sabor marcante que conquista.</p>
+              <div class="menu-meta">
+                <span class="tag">Grãos selecionados</span>
+              </div>
+              <a class="btn-order" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20*Caf%C3%A9%20Gourmet*%20(R%24%2016%2C00)." target="_blank" rel="noopener noreferrer">
+                <span>Pedir este item</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Café Light -->
+          <article class="menu-item reveal" data-category="cafes">
+            <div class="menu-media">
+              <button class="lightbox-trigger" type="button" data-full="./assets/cafe-light-800.jpg" data-alt="Café light servido em copo" aria-label="Ampliar foto do Café Light">
+                <picture>
+                  <source type="image/webp" srcset="./assets/cafe-light-480.webp 480w, ./assets/cafe-light-800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                  <img src="./assets/cafe-light-800.jpg" srcset="./assets/cafe-light-480.jpg 480w, ./assets/cafe-light-800.jpg 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Café light servido em copo" loading="lazy" width="800" height="622">
+                </picture>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                </span>
+              </button>
+            </div>
+            <div class="menu-body">
+              <div class="menu-top">
+                <h3>Café Light</h3>
+                <span class="price">R$ 10,00</span>
+              </div>
+              <p class="menu-desc">Leve e suave, para quem prefere um café mais delicado sem perder o sabor.</p>
+              <div class="menu-meta">
+                <span class="tag">Leve</span>
+                <span class="tag">Opção suave</span>
+              </div>
+              <a class="btn-order" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20*Caf%C3%A9%20Light*%20(R%24%2010%2C00)." target="_blank" rel="noopener noreferrer">
+                <span>Pedir este item</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Bolo de Morango -->
+          <article class="menu-item reveal" data-category="doces">
+            <div class="menu-media">
+              <button class="lightbox-trigger" type="button" data-full="./assets/bolo-morango-800.jpg" data-alt="Fatia de bolo de morango" aria-label="Ampliar foto do Bolo de Morango">
+                <picture>
+                  <source type="image/webp" srcset="./assets/bolo-morango-480.webp 480w, ./assets/bolo-morango-800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                  <img src="./assets/bolo-morango-800.jpg" srcset="./assets/bolo-morango-480.jpg 480w, ./assets/bolo-morango-800.jpg 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Fatia de bolo de morango" loading="lazy" width="800" height="622">
+                </picture>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                </span>
+              </button>
+            </div>
+            <div class="menu-body">
+              <div class="menu-top">
+                <h3>Bolo de Morango</h3>
+                <span class="price">R$ 12,00</span>
+              </div>
+              <p class="menu-desc">Massa fofinha com cobertura cremosa e morangos frescos. Doce na medida certa.</p>
+              <div class="menu-meta">
+                <span class="tag">Fresquinho</span>
+              </div>
+              <a class="btn-order" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20*Bolo%20de%20Morango*%20(R%24%2012%2C00)." target="_blank" rel="noopener noreferrer">
+                <span>Pedir este item</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Bolo de Morango Especial -->
+          <article class="menu-item reveal" data-category="doces">
+            <div class="menu-media">
+              <button class="lightbox-trigger" type="button" data-full="./assets/bolo-morango-2-800.jpg" data-alt="Bolo de morango especial decorado" aria-label="Ampliar foto do Bolo de Morango Especial">
+                <picture>
+                  <source type="image/webp" srcset="./assets/bolo-morango-2-480.webp 480w, ./assets/bolo-morango-2-800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                  <img src="./assets/bolo-morango-2-800.jpg" srcset="./assets/bolo-morango-2-480.jpg 480w, ./assets/bolo-morango-2-800.jpg 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Bolo de morango especial decorado" loading="lazy" width="800" height="622">
+                </picture>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                </span>
+              </button>
+              <span class="menu-badge badge-fav">Favorito da casa</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-top">
+                <h3>Bolo de Morango Especial</h3>
+                <span class="price">R$ 14,00</span>
+              </div>
+              <p class="menu-desc">Nossa receita especial, ainda mais recheada e irresistível. Perfeito para compartilhar.</p>
+              <div class="menu-meta">
+                <span class="tag">Especial da casa</span>
+              </div>
+              <a class="btn-order" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20*Bolo%20de%20Morango%20Especial*%20(R%24%2014%2C00)." target="_blank" rel="noopener noreferrer">
+                <span>Pedir este item</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Salgado de Legumes -->
+          <article class="menu-item reveal" data-category="salgados">
+            <div class="menu-media">
+              <button class="lightbox-trigger" type="button" data-full="./assets/salgado-legumes-800.jpg" data-alt="Salgado assado recheado com legumes" aria-label="Ampliar foto do Salgado de Legumes">
+                <picture>
+                  <source type="image/webp" srcset="./assets/salgado-legumes-480.webp 480w, ./assets/salgado-legumes-800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                  <img src="./assets/salgado-legumes-800.jpg" srcset="./assets/salgado-legumes-480.jpg 480w, ./assets/salgado-legumes-800.jpg 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Salgado assado recheado com legumes" loading="lazy" width="800" height="622">
+                </picture>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                </span>
+              </button>
+              <span class="menu-badge badge-veggie">Opção vegetariana</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-top">
+                <h3>Salgado de Legumes</h3>
+                <span class="price">R$ 10,00</span>
+              </div>
+              <p class="menu-desc">Crosta dourada e recheio de legumes bem temperado. Sabor que surpreende.</p>
+              <div class="menu-meta">
+                <span class="tag">Vegetariano</span>
+                <span class="tag">Assado</span>
+              </div>
+              <a class="btn-order" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20*Salgado%20de%20Legumes*%20(R%24%2010%2C00)." target="_blank" rel="noopener noreferrer">
+                <span>Pedir este item</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu-note">* Preços sujeitos a alteração. Consulte disponibilidade no dia.</p>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="section section-alt" id="depoimentos" aria-labelledby="titulo-depoimentos">
+      <div class="section-inner">
+        <p class="eyebrow">Depoimentos</p>
+        <h2 id="titulo-depoimentos">Quem prova, volta</h2>
+        <p class="section-desc">Um pouco do carinho que a gente recebe todo dia.</p>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              “O café é maravilhoso e o atendimento faz a gente se sentir em casa. Virou minha pausa favorita do dia.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">M</span>
+              <div>
+                <cite>Marina S.</cite>
+                <span class="author-meta">Cliente</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              “O bolo de morango é simplesmente incrível! Ambiente calmo, Wi-Fi bom e café sempre fresquinho.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">R</span>
+              <div>
+                <cite>Rafael T.</cite>
+                <span class="author-meta">Cliente</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Melhor salgado da região. Dá pra ver que tudo é feito com carinho. Recomendo demais!”
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">C</span>
+              <div>
+                <cite>Camila A.</cite>
+                <span class="author-meta">Cliente</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORÁRIO -->
+    <section class="section" id="horario" aria-labelledby="titulo-horario">
+      <div class="section-inner">
+        <p class="eyebrow">Horário de funcionamento</p>
+        <h2 id="titulo-horario">Estamos te esperando</h2>
+        <p class="section-desc">Passe aqui para um café quentinho no seu melhor horário.</p>
+
+        <div class="horario-container reveal">
+          <div class="horario-visual">
+            <img class="relogio-img" src="./assets/relogio.svg" alt="Ilustração de relógio" width="220" height="220" loading="lazy">
+          </div>
+          <div class="horario-info">
+            <ul class="horario-lista">
+              <li><span class="dia">Segunda a Sexta</span><span class="hora">08:00 às 20:00</span></li>
+              <li><span class="dia">Sábado</span><span class="hora">09:00 às 18:00</span></li>
+              <li><span class="dia">Domingo</span><span class="hora">09:00 às 14:00</span></li>
+            </ul>
+            <p class="horario-obs">
+              <span class="horario-obs-icon" aria-hidden="true">ℹ️</span>
+              Feriados: consulte nossas redes sociais.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONDE ESTAMOS -->
+    <section class="section section-alt" id="onde-estamos" aria-labelledby="titulo-onde">
+      <div class="section-inner">
+        <p class="eyebrow">Onde estamos</p>
+        <h2 id="titulo-onde">Venha nos visitar</h2>
+        <p class="section-desc">Um cantinho fácil de chegar, pertinho de você.</p>
+
+        <div class="location-layout reveal">
+          <div class="location-card">
+            <div class="location-item">
+              <div class="location-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Endereço</h3>
+                <p>Rua das Flores, 123 — Centro<br>São Paulo — SP, 01000-000</p>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <div class="location-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h3>Telefone / WhatsApp</h3>
+                <p><a class="text-link" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Caf%C3%A9%20Do%20Bairro." target="_blank" rel="noopener noreferrer">(00) 99999-0000</a></p>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <div class="location-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h3>Hoje</h3>
+                <p>Segunda a Sexta: 08:00 às 20:00</p>
+                <p class="muted small">Confira o horário completo acima.</p>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Rua+das+Flores+123+Centro+Sao+Paulo+SP" target="_blank" rel="noopener noreferrer">
+                <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Como chegar
+              </a>
+              <a class="btn btn-secondary" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20saber%20como%20chegar%20no%20Caf%C3%A9%20Do%20Bairro." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="map-card" aria-label="Mapa ilustrativo de localização">
+            <div class="map-placeholder">
+              <div class="map-grid" aria-hidden="true"></div>
+              <div class="map-road map-road-a" aria-hidden="true"></div>
+              <div class="map-road map-road-b" aria-hidden="true"></div>
+              <div class="map-park" aria-hidden="true"></div>
+              <div class="map-pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="44" height="44" fill="#8b4513" stroke="#fff7ef" stroke-width="1.2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              </div>
+              <div class="map-label">
+                <strong>Café Do Bairro</strong>
+                <span>Rua das Flores, 123 — Centro</span>
+              </div>
+            </div>
+            <p class="map-caption">Clique em “Como chegar” para abrir a rota no Google Maps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section" id="contato" aria-labelledby="titulo-contato">
+      <div class="section-inner">
+        <p class="eyebrow">Contato</p>
+        <h2 id="titulo-contato">Fale com a gente</h2>
+        <p class="section-desc">Peça pelo WhatsApp ou acompanhe as novidades nas redes.</p>
+
+        <div class="contact-layout reveal">
+          <ul class="contato-lista">
+            <li>
+              <a class="contato-link whatsapp" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Caf%C3%A9%20Do%20Bairro%20e%20gostaria%20de%20atendimento." target="_blank" rel="noopener noreferrer">
+                <span class="contato-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.15-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.62 0 12-5.38 12-12 0-3.2-1.25-6.21-3.5-8.52zM12.02 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.65.95.97-3.56-.24-.37a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.45-9.9 9.92-9.9 2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.9-9.98 9.9zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+                </span>
+                <span class="contato-text">
+                  <strong>WhatsApp</strong>
+                  <small>(00) 99999-0000</small>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="contato-link instagram" href="https://www.instagram.com/cafedobairro.sp/" target="_blank" rel="noopener noreferrer">
+                <span class="contato-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></svg>
+                </span>
+                <span class="contato-text">
+                  <strong>Instagram</strong>
+                  <small>@cafedobairro.sp</small>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="contato-link facebook" href="https://www.facebook.com/cafedobairro.sp/" target="_blank" rel="noopener noreferrer">
+                <span class="contato-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+                </span>
+                <span class="contato-text">
+                  <strong>Facebook</strong>
+                  <small>/cafedobairro.sp</small>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="contact-cta-card">
+            <p class="contact-cta-label">Resposta rápida</p>
+            <h3>Faça seu pedido pelo WhatsApp</h3>
+            <p>É só clicar no botão abaixo e nos contar o que você quer. A gente prepara com carinho.</p>
+            <a class="btn btn-primary btn-full" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido.%20%F0%9F%98%8A" target="_blank" rel="noopener noreferrer">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.15-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.62 0 12-5.38 12-12 0-3.2-1.25-6.21-3.5-8.52zM12.02 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.65.95.97-3.56-.24-.37a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.45-9.9 9.92-9.9 2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.9-9.98 9.9zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+              Chamar no WhatsApp
+            </a>
+            <p class="contact-cta-note">Respondemos o mais rápido possível.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand-block">
+        <p class="footer-brand">Café Do Bairro</p>
+        <p class="footer-tagline">O melhor do melhor, pertinho de você.</p>
+        <p class="footer-address">Rua das Flores, 123 — Centro, São Paulo/SP</p>
+      </div>
+      <div class="footer-nav" aria-label="Links do rodapé">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#horario">Horário</a>
+        <a href="#onde-estamos">Onde estamos</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-meta">
+        <p class="footer-copy">&copy; <span id="footerYear">2026</span> Café Do Bairro. Feito com carinho para o seu dia.</p>
+        <a class="back-to-top" href="#inicio">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a class="whatsapp-float" href="https://wa.me/5500999990000?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Caf%C3%A9%20Do%20Bairro." target="_blank" rel="noopener noreferrer" aria-label="Pedir pelo WhatsApp (abre em nova aba)" title="Pedir pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.15-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.62 0 12-5.38 12-12 0-3.2-1.25-6.21-3.5-8.52zM12.02 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.65.95.97-3.56-.24-.37a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.45-9.9 9.92-9.9 2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.9-9.98 9.9zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span class="whatsapp-float-text">Peça aqui</span>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Imagem ampliada">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Fechar imagem">×</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" width="900" height="700">
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

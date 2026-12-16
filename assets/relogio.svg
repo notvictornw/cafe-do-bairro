@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Relógio">
+  <defs>
+    <radialGradient id="face" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#fffaf2"/>
+      <stop offset="100%" stop-color="#e8d8c6"/>
+    </radialGradient>
+    <filter id="ds" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <circle cx="128" cy="128" r="112" fill="#6b3f23" filter="url(#ds)"/>
+  <circle cx="128" cy="128" r="100" fill="url(#face)" stroke="#d2b89a" stroke-width="4"/>
+  <!-- hour marks -->
+  <g stroke="#6b3f23" stroke-linecap="round">
+    <line x1="128" y1="42" x2="128" y2="58" stroke-width="5"/>
+    <line x1="128" y1="198" x2="128" y2="214" stroke-width="5"/>
+    <line x1="42" y1="128" x2="58" y2="128" stroke-width="5"/>
+    <line x1="198" y1="128" x2="214" y2="128" stroke-width="5"/>
+  </g>
+  <g stroke="#8a5a3a" stroke-linecap="round" stroke-width="3">
+    <line x1="171" y1="53" x2="163" y2="67"/>
+    <line x1="203" y1="85" x2="189" y2="93"/>
+    <line x1="203" y1="171" x2="189" y2="163"/>
+    <line x1="171" y1="203" x2="163" y2="189"/>
+    <line x1="85" y1="203" x2="93" y2="189"/>
+    <line x1="53" y1="171" x2="67" y2="163"/>
+    <line x1="53" y1="85" x2="67" y2="93"/>
+    <line x1="85" y1="53" x2="93" y2="67"/>
+  </g>
+  <!-- hands (10:10) -->
+  <line x1="128" y1="136" x2="128" y2="78" stroke="#4a2a18" stroke-width="7" stroke-linecap="round"/>
+  <line x1="128" y1="136" x2="168" y2="100" stroke="#6b3f23" stroke-width="5" stroke-linecap="round"/>
+  <line x1="128" y1="140" x2="108" y2="158" stroke="#c86b2a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="7" fill="#c86b2a"/>
+  <circle cx="128" cy="128" r="3" fill="#fff3e6"/>
+</svg>
